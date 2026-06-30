@@ -1,7 +1,7 @@
 body{
     padding: 0%;
     margin: 0%;
-    background-color: wheat;
+    background-color: rgb(143, 246, 129);
     
 }
 #text{ 
@@ -9,6 +9,7 @@ body{
     padding: 0%;
     font-size: 130px;
     text-align: center;
+    text-shadow: 2px 3px 4px black;
 }
 .image{
     width: 400px;
